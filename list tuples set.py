@@ -1,0 +1,25 @@
+list = ["Apple", "Orange", "Banana"]
+print(list)
+for x in list:
+    print(x)
+print("Apple" in list)
+list.append("pinapple")
+list.remove("pineapple")
+list.insert("pineaplle")
+list.sort()
+list.reverse( )
+list.clear()
+list.index("apple")
+#SET
+sets = {"apple", "orange", "banana"}
+list.append("pinapple")
+list.remove("pineapple")
+list.insert("pineaplle")
+list.sort()
+list.reverse( )
+list.clear()
+list.index("apple")
+list.add()
+list.pop()
+thistuple = ("A", "H", "I")
+print(thistuple)

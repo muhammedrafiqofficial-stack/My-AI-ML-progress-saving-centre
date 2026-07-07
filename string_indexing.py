@@ -1,0 +1,10 @@
+credit_number = "12345-567-889694-2080467"
+print(credit_number[0])
+print(credit_number[0:4])
+print(credit_number[5:8])
+print(credit_number[0:])
+print(credit_number[-1])
+print(credit_number[::3])
+last = (credit_number[-5:-1])
+print(last)
+print(credit_number[::-1])
